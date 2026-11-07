@@ -1,0 +1,254 @@
+{:lang :gd,
+ :book :1-timothy,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-13T06:06:53.499078335Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-13T06:06:53.499078335Z",
+  2 "2026-10-13T06:06:53.499078335Z",
+  3 "2026-10-13T06:06:53.499078335Z",
+  4 "2026-10-13T06:06:53.499078335Z",
+  5 "2026-10-13T06:06:53.499078335Z",
+  6 "2026-10-13T06:06:53.499078335Z",
+  7 "2026-10-13T06:06:53.499078335Z",
+  8 "2026-10-13T06:06:53.499078335Z",
+  9 "2026-10-13T06:06:53.499078335Z",
+  10 "2026-10-13T06:06:53.499078335Z",
+  11 "2026-10-13T06:06:53.499078335Z",
+  12 "2026-10-13T06:06:53.499078335Z",
+  13 "2026-10-13T06:06:53.499078335Z",
+  14 "2026-10-13T06:06:53.499078335Z",
+  15 "2026-10-13T06:06:53.499078335Z",
+  16 "2026-10-13T06:06:53.499078335Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πιστὸς" "earbsach"]
+   ["ὁ" "an"]
+   ["λόγος·" "facal"]
+   ["εἴ" "ma"]
+   ["τις" "cuideigin"]
+   ["ἐπισκοπῆς" "searmonachd"]
+   ["ὀρέγεται," "a' sireadh"]
+   ["καλοῦ" "deagh"]
+   ["ἔργου" "obair"]
+   ["ἐπιθυμεῖ." "a' miannachadh"]],
+  2
+  [["δεῖ" "feumar"]
+   ["οὖν" "uiread sin"]
+   ["τὸν" "an"]
+   ["ἐπίσκοπον" "searmonach"]
+   ["ἀνεπίλημπτον" "neo-chiontach"]
+   ["εἶναι," "a bhith"]
+   ["μιᾶς" "aon"]
+   ["γυναικὸς" "mnà"]
+   ["ἄνδρα," "fear"]
+   ["νηφάλιον," "inbheach"]
+   ["σώφρονα," "tuigseach"]
+   ["κόσμιον," "sgeimheil"]
+   ["φιλόξενον," "aoigheil"]
+   ["διδακτικόν," "teagaisgeil"]],
+  3
+  [["μὴ" "na"]
+   ["πάροινον," "deoch-làidir"]
+   ["μὴ" "na"]
+   ["πλήκτην," "bualadair"]
+   ["ἀλλὰ" "ach"]
+   ["ἐπιεικῆ," "sèimh"]
+   ["ἄμαχον," "sìtheil"]
+   ["ἀφιλάργυρον," "gun ghràdh air airgead"]],
+  4
+  [["τοῦ" "a"]
+   ["ἰδίου" "fhèin"]
+   ["οἴκου" "taighe"]
+   ["καλῶς" "gu math"]
+   ["προϊστάμενον," "a' ceannsad"]
+   ["τέκνα" "clann"]
+   ["ἔχοντα" "aig"]
+   ["ἐν" "ann an"]
+   ["ὑποταγῇ" "umhlachd"]
+   ["μετὰ" "le"]
+   ["πάσης" "gach"]
+   ["σεμνότητος·" "uird"]],
+  5
+  [["εἰ" "ma"]
+   ["δέ" "ach"]
+   ["τις" "cuideigin"]
+   ["τοῦ" "a"]
+   ["ἰδίου" "fhèin"]
+   ["οἴκου" "taighe"]
+   ["προστῆναι" "a ceannsad"]
+   ["οὐκ" "chan"]
+   ["οἶδεν," "aithne"]
+   ["πῶς" "ciamar"]
+   ["ἐκκλησίας" "eaglaise"]
+   ["θεοῦ" "Dhè"]
+   ["ἐπιμελήσεται;" "dèan cùram"]],
+  6
+  [["μὴ" "na"]
+   ["νεόφυτον," "fear ùr-phlandaichte"]
+   ["ἵνα" "gus am"]
+   ["μὴ" "na"]
+   ["τυφωθεὶς" "a' sealtainn le uaill"]
+   ["εἰς" "a-steach"]
+   ["κρίμα" "breith"]
+   ["ἐμπέσῃ" "tuit"]
+   ["τοῦ" "an"]
+   ["διαβόλου." "diabhail"]],
+  7
+  [["δεῖ" "feumar"]
+   ["δὲ" "ach"]
+   ["καὶ" "cuideachd"]
+   ["μαρτυρίαν" "dearbhadh"]
+   ["καλὴν" "math"]
+   ["ἔχειν" "a bhith aige"]
+   ["ἀπὸ" "bho"]
+   ["τῶν" "na"]
+   ["ἔξωθεν," "muigh"]
+   ["ἵνα" "gus am"]
+   ["μὴ" "na"]
+   ["εἰς" "a-steach"]
+   ["ὀνειδισμὸν" "toirt nàire"]
+   ["ἐμπέσῃ" "tuit"]
+   ["καὶ" "agus"]
+   ["παγίδα" "ribe"]
+   ["τοῦ" "an"]
+   ["διαβόλου." "diabhail"]],
+  8
+  [["διακόνους" "diacaig"]
+   ["ὡσαύτως" "mar an ceudna"]
+   ["σεμνούς," "urramach"]
+   ["μὴ" "na"]
+   ["διλόγους," "cànanach"]
+   ["μὴ" "na"]
+   ["οἴνῳ" "fìona"]
+   ["πολλῷ" "mòran"]
+   ["προσέχοντας," "a' toirt aire"]
+   ["μὴ" "na"]
+   ["αἰσχροκερδεῖς," "sanntach air tuarastal"]],
+  9
+  [["ἔχοντας" "aig"]
+   ["τὸ" "an"]
+   ["μυστήριον" "dìomhair"]
+   ["τῆς" "na"]
+   ["πίστεως" "creidimh"]
+   ["ἐν" "ann an"]
+   ["καθαρᾷ" "glan"]
+   ["συνειδήσει." "co-fhios"]],
+  10
+  [["καὶ" "agus"]
+   ["οὗτοι" "na fir seo"]
+   ["δὲ" "ach"]
+   ["δοκιμαζέσθωσαν" "bidh iad 'gan cur fo dheuchainn"]
+   ["πρῶτον," "an toiseach"]
+   ["εἶτα" "an uairsin"]
+   ["διακονείτωσαν" "bidh iad a' frithealadh"]
+   ["ἀνέγκλητοι" "neo-chiontach"]
+   ["ὄντες." "a' bhith"]],
+  11
+  [["γυναῖκας" "mnathan"]
+   ["ὡσαύτως" "mar an ceudna"]
+   ["σεμνάς," "urramach"]
+   ["μὴ" "na"]
+   ["διαβόλους," "meallair"]
+   ["νηφαλίους," "inbheach"]
+   ["πιστὰς" "earbsach"]
+   ["ἐν" "ann an"]
+   ["πᾶσιν." "gach nì"]],
+  12
+  [["διάκονοι" "diacaig"]
+   ["ἔστωσαν" "bidh iad"]
+   ["μιᾶς" "aon"]
+   ["γυναικὸς" "mnà"]
+   ["ἄνδρες," "fir"]
+   ["τέκνων" "cloinne"]
+   ["καλῶς" "gu math"]
+   ["προϊστάμενοι" "a' ceannsad"]
+   ["καὶ" "agus"]
+   ["τῶν" "nan"]
+   ["ἰδίων" "fhèin"]
+   ["οἴκων·" "taighean"]],
+  13
+  [["οἱ" "na"]
+   ["γὰρ" "oir"]
+   ["καλῶς" "gu math"]
+   ["διακονήσαντες" "air searmonachadh"]
+   ["βαθμὸν" "ceum"]
+   ["ἑαυτοῖς" "dha fhèin"]
+   ["καλὸν" "math"]
+   ["περιποιοῦνται" "ga fhaighinn fhèin"]
+   ["καὶ" "agus"]
+   ["πολλὴν" "mòr"]
+   ["παρρησίαν" "dùrachd"]
+   ["ἐν" "ann an"]
+   ["πίστει" "creideamh"]
+   ["τῇ" "na"]
+   ["ἐν" "ann an"]
+   ["Χριστῷ" "Chrìosd"]
+   ["Ἰησοῦ." "Iosa"]],
+  14
+  [["Ταῦτά" "Na nithean seo"]
+   ["σοι" "dhut"]
+   ["γράφω," "sgriobh mi"]
+   ["ἐλπίζων" "an dùil"]
+   ["ἐλθεῖν" "a thighinn"]
+   ["πρὸς" "gu"]
+   ["σὲ" "thusa"]
+   ["τάχιον·" "nas luaithe"]],
+  15
+  [["ἐὰν" "ma"]
+   ["δὲ" "ach"]
+   ["βραδύνω," "bhios mi maillean"]
+   ["ἵνα" "gus am bi"]
+   ["εἰδῇς" "ag eòlas tu"]
+   ["πῶς" "ciamar"]
+   ["δεῖ" "feumar"]
+   ["ἐν" "ann an"]
+   ["οἴκῳ" "taigh"]
+   ["θεοῦ" "Dè"]
+   ["ἀναστρέφεσθαι," "a bhith beò"]
+   ["ἥτις" "a tha"]
+   ["ἐστὶν" "is"]
+   ["ἐκκλησία" "eaglais"]
+   ["θεοῦ" "Dè"]
+   ["ζῶντος," "bheò"]
+   ["στῦλος" "pilear"]
+   ["καὶ" "agus"]
+   ["ἑδραίωμα" "bunait"]
+   ["τῆς" "na"]
+   ["ἀληθείας." "fìrinn"]],
+  16
+  [["καὶ" "Agus"]
+   ["ὁμολογουμένως" "gu h-aithnichte"]
+   ["μέγα" "mòr"]
+   ["ἐστὶν" "tha"]
+   ["τὸ" "an"]
+   ["τῆς" "na"]
+   ["εὐσεβείας" "diadhachd"]
+   ["μυστήριον·" "rùn-dìomhair"]
+   ["ὃς" "a chaidh"]
+   ["ἐφανερώθη" "fhollaisichte"]
+   ["ἐν" "ann an"]
+   ["σαρκί," "feòil"]
+   ["ἐδικαιώθη" "fhireantaichte"]
+   ["ἐν" "ann an"]
+   ["πνεύματι," "Spiorad"]
+   ["ὤφθη" "chaidh fhaicinn"]
+   ["ἀγγέλοις," "ainglibh"]
+   ["ἐκηρύχθη" "chaidh fhoillseachadh"]
+   ["ἐν" "do"]
+   ["ἔθνεσιν," "nàiseanan"]
+   ["ἐπιστεύθη" "chaidfhuirte"]
+   ["ἐν" "anns"]
+   ["κόσμῳ," "saoghal"]
+   ["ἀνελήμφθη" "chaidh àrdachadh"]
+   ["ἐν" "ann an"]
+   ["δόξῃ." "glòir"]]}}

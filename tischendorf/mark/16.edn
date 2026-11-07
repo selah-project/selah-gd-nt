@@ -1,0 +1,356 @@
+{:lang :gd,
+ :book :mark,
+ :chapter 16,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-13T06:06:53.499078335Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "a1b3aab2e7bb46e77ddd62704aa3e7d497873150133d0828a2db35aed6be9a5d"}},
+ :receipts
+ {1 "2026-10-13T06:06:53.499078335Z",
+  2 "2026-10-13T06:06:53.499078335Z",
+  3 "2026-10-13T06:06:53.499078335Z",
+  4 "2026-10-13T06:06:53.499078335Z",
+  5 "2026-10-13T06:06:53.499078335Z",
+  6 "2026-10-13T06:06:53.499078335Z",
+  7 "2026-10-13T06:06:53.499078335Z",
+  8 "2026-10-13T06:06:53.499078335Z",
+  9 "2026-10-13T06:06:53.499078335Z",
+  10 "2026-10-13T06:06:53.499078335Z",
+  11 "2026-10-13T06:06:53.499078335Z",
+  12 "2026-10-13T06:06:53.499078335Z",
+  13 "2026-10-13T06:06:53.499078335Z",
+  14 "2026-10-13T06:06:53.499078335Z",
+  15 "2026-10-13T06:06:53.499078335Z",
+  16 "2026-10-13T06:06:53.499078335Z",
+  17 "2026-10-13T06:06:53.499078335Z",
+  18 "2026-10-13T06:06:53.499078335Z",
+  19 "2026-10-13T06:06:53.499078335Z",
+  20 "2026-10-13T06:06:53.499078335Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Καὶ" "agus"]
+   ["διαγενομένου" "air a dhol seachad"]
+   ["τοῦ" "an"]
+   ["σαββάτου" "Shàbaid"]
+   ["Μαρία" "Màiri"]
+   ["ἡ" "an"]
+   ["Μαγδαληνὴ" "Mhagdalenach"]
+   ["καὶ" "agus"]
+   ["Μαρία" "Màiri"]
+   ["ἡ" "an"]
+   ["Ἰακώβου" "Sheumas"]
+   ["καὶ" "agus"]
+   ["Σαλώμη" "Salòme"]
+   ["ἠγόρασαν" "cheannaich iad"]
+   ["ἀρώματα," "fàileasan"]
+   ["ἵνα" "gus am faigh iad"]
+   ["ἐλθοῦσαι" "a' tighinn"]
+   ["ἀλείψωσιν" "unga iad"]
+   ["αὐτόν." "e"]],
+  2
+  [["καὶ" "agus"]
+   ["λίαν" "glè"]
+   ["πρωῒ" "tràth sa mhadainn"]
+   ["τῇ" "an"]
+   ["μιᾷ" "aon"]
+   ["τῶν" "nan"]
+   ["σαββάτων" "Sàbaid"]
+   ["ἔρχονται" "thig iad"]
+   ["ἐπὶ" "gu"]
+   ["τὸ" "an"]
+   ["μνῆμα," "uaigh"]
+   ["ἀνατείλαντος" "air èirigh"]
+   ["τοῦ" "an"]
+   ["ἡλίου." "grèine"]],
+  3
+  [["καὶ" "agus"]
+   ["ἔλεγον" "bha iad ag ràdh"]
+   ["πρὸς" "ri"]
+   ["ἑαυτάς·" "fhèin"]
+   ["τίς" "cò"]
+   ["ἀποκυλίσει" "rolaidh"]
+   ["ἡμῖν" "dhuinn"]
+   ["τὸν" "an"]
+   ["λίθον" "chloich"]
+   ["ἐκ" "bhon"]
+   ["τῆς" "an"]
+   ["θύρας" "doras"]
+   ["τοῦ" "an"]
+   ["μνημείου;" "uaighe"]],
+  4
+  [["καὶ" "agus"]
+   ["ἀναβλέψασαι" "air am faicinn suas"]
+   ["θεωροῦσιν" "chì iad"]
+   ["ὅτι" "gun"]
+   ["ἀνακεκύλισται" "tha e air a roladh air falbh"]
+   ["ὁ" "an"]
+   ["λίθος·" "chloich"]
+   ["ἦν" "bha"]
+   ["γὰρ" "oir"]
+   ["μέγας" "mòr"]
+   ["σφόδρα." "glè"]],
+  5
+  [["καὶ" "agus"]
+   ["εἰσελθοῦσαι" "a' dol a-steach"]
+   ["εἰς" "gu"]
+   ["τὸ" "an"]
+   ["μνημεῖον" "uaigh"]
+   ["εἶδον" "chunnaic iad"]
+   ["νεανίσκον" "òganaich"]
+   ["καθήμενον" "na shuidhe"]
+   ["ἐν" "anns"]
+   ["τοῖς" "an"]
+   ["δεξιοῖς" "taobh deas"]
+   ["περιβεβλημένον" "air a chur timcheall air"]
+   ["στολὴν" "èideadh"]
+   ["λευκήν," "geal"]
+   ["καὶ" "agus"]
+   ["ἐξεθαμβήθησαν." "bha iongnadh mòr orra"]],
+  6
+  [["ὁ" "an"]
+   ["δὲ" "ach"]
+   ["λέγει" "tha e ag ràdh"]
+   ["αὐταῖς·" "riutha"]
+   ["μὴ" "na"]
+   ["ἐκθαμβεῖσθε." "gabh sgàth"]
+   ["Ἰησοῦν" "Iosa"]
+   ["ζητεῖτε" "tha sibh a' lorg"]
+   ["τὸν" "an"]
+   ["Ναζαρηνὸν" "Nasaretach"]
+   ["τὸν" "an"]
+   ["ἐσταυρωμένον·" "air a cheusadh"]
+   ["ἠγέρθη," "chaidh a thogail"]
+   ["οὐκ" "chan"]
+   ["ἔστιν" "eil e"]
+   ["ὧδε·" "an seo"]
+   ["ἴδε" "feuch"]
+   ["ὁ" "an"]
+   ["τόπος" "àite"]
+   ["ὅπου" "far an"]
+   ["ἔθηκαν" "chuir iad"]
+   ["αὐτόν." "e"]],
+  7
+  [["ἀλλὰ" "ach"]
+   ["ὑπάγετε" "imich"]
+   ["εἴπατε" "abair"]
+   ["τοῖς" "dhan"]
+   ["μαθηταῖς" "oiseanaibh"]
+   ["αὐτοῦ" "aige"]
+   ["καὶ" "agus"]
+   ["τῷ" "don"]
+   ["Πέτρῳ" "Pheadair"]
+   ["ὅτι" "gun"]
+   ["προάγει" "bheir e air adhart"]
+   ["ὑμᾶς" "sibh"]
+   ["εἰς" "gu"]
+   ["τὴν" "an"]
+   ["Γαλιλαίαν·" "Ghalile"]
+   ["ἐκεῖ" "an sin"]
+   ["αὐτὸν" "e"]
+   ["ὄψεσθε," "chì sibh"]
+   ["καθὼς" "mar"]
+   ["εἶπεν" "thuirt e"]
+   ["ὑμῖν." "ribh"]],
+  8
+  [["καὶ" "agus"]
+   ["ἐξελθοῦσαι" "air dol a-mach"]
+   ["ἔφυγον" "theich iad"]
+   ["ἀπὸ" "bho"]
+   ["τοῦ" "an"]
+   ["μνημείου·" "uaighe"]
+   ["εἶχεν" "bha"]
+   ["γὰρ" "oir"]
+   ["αὐτὰς" "iad"]
+   ["τρόμος" "crith"]
+   ["καὶ" "agus"]
+   ["ἔκστασις," "iongantas"]
+   ["καὶ" "agus"]
+   ["οὐδενὶ" "duine sam bith"]
+   ["οὐδὲν" "ni sam bith"]
+   ["εἶπον·" "cha do thuirt iad"]
+   ["ἐφοβοῦντο" "bha iad fo eagal"]
+   ["γάρ." "oir"]],
+  9
+  [["Ἀναστὰς" "air èirigh"]
+   ["δὲ" "ach"]
+   ["πρωῒ" "madainn tràth"]
+   ["πρώτῃ" "a' chiad"]
+   ["σαββάτου" "là na Sàbaid"]
+   ["ἐφάνη" "nochd e"]
+   ["πρῶτον" "an toiseach"]
+   ["Μαρίᾳ" "Màiri"]
+   ["τῇ" "don"]
+   ["Μαγδαληνῇ," "Mhadalach"]
+   ["ἀφ'" "bho"]
+   ["ἧς" "an robh"]
+   ["ἐκβεβλήκει" "bh'eugair e"]
+   ["ἑπτὰ" "seachd"]
+   ["δαιμόνια." "deamhainn"]],
+  10
+  [["ἐκείνη" "i"]
+   ["πορευθεῖσα" "air a dhol"]
+   ["ἀπήγγειλεν" "fiosraigheadh i"]
+   ["τοῖς" "dha na"]
+   ["μετ'" "le"]
+   ["αὐτοῦ" "esan"]
+   ["γενομένοις," "a bhith còmhla"]
+   ["πενθοῦσιν" "a' brònadh"]
+   ["καὶ" "agus"]
+   ["κλαίουσιν." "a' caoidh"]],
+  11
+  [["κἀκεῖνοι" "agus na daoine sin"]
+   ["ἀκούσαντες" "air cluinntinn"]
+   ["ὅτι" "gu"]
+   ["ζῇ" "tha e beò"]
+   ["καὶ" "agus"]
+   ["ἐθεάθη" "chunnacas e"]
+   ["ὑπ'" "leatha"]
+   ["αὐτῆς" "fhèin"]
+   ["ἠπίστησαν." "cha do chreid iad"]],
+  12
+  [["Μετὰ" "an dèidh"]
+   ["δὲ" "ach"]
+   ["ταῦτα" "na nithean sin"]
+   ["δυσὶν" "dithis"]
+   ["ἐξ" "de"]
+   ["αὐτῶν" "an iarraidh"]
+   ["περιπατοῦσιν" "a' coiseachd"]
+   ["ἐφανερώθη" "nochdadh e"]
+   ["ἐν" "ann an"]
+   ["ἑτέρᾳ" "eadar-dhealaichte"]
+   ["μορφῇ," "cruth"]
+   ["πορευομένοις" "a' dol"]
+   ["εἰς" "do"]
+   ["ἀγρόν." "achaidh"]],
+  13
+  [["κἀκεῖνοι" "agus na daoine sin"]
+   ["ἀπελθόντες" "air falbh"]
+   ["ἀπήγγειλαν" "fhiosraich iad"]
+   ["τοῖς" "do na"]
+   ["λοιποῖς·" "làimheach"]
+   ["οὐδὲ" "cha do chreid"]
+   ["ἐκείνοις" "esan"]
+   ["ἐπίστευσαν." "iad"]],
+  14
+  [["Ὕστερον" "as dèidh sin"]
+   ["ἀνακειμένοις" "a' suidhe ris a' bhòrd"]
+   ["αὐτοῖς" "dhaibh"]
+   ["τοῖς" "do na"]
+   ["ἕνδεκα" "aon deug"]
+   ["ἐφανερώθη," "nochdadh e"]
+   ["καὶ" "agus"]
+   ["ὠνείδισεν" "thoisich e air a chàineadh"]
+   ["τὴν" "an"]
+   ["ἀπιστίαν" "eas-creideamh"]
+   ["αὐτῶν" "an cuid"]
+   ["καὶ" "agus"]
+   ["σκληροκαρδίαν," "cruadhadh-cridhe"]
+   ["ὅτι" "a chionn"]
+   ["τοῖς" "do na"]
+   ["θεασαμένοις" "air am faicinn"]
+   ["αὐτὸν" "esan"]
+   ["ἐγηγερμένον" "air a thùrseadh"]
+   ["οὐκ" "cha do"]
+   ["ἐπίστευσαν." "chreid iad"]],
+  15
+  [["καὶ" "agus"]
+   ["εἶπεν" "thuirt e"]
+   ["αὐτοῖς·" "riutha"]
+   ["πορευθέντες" "a' dol"]
+   ["εἰς" "gu"]
+   ["τὸν" "an"]
+   ["κόσμον" "saoghal"]
+   ["ἅπαντα" "uile"]
+   ["κηρύξατε" "searmonaichibh"]
+   ["τὸ" "an"]
+   ["εὐαγγέλιον" "soisgeul"]
+   ["πάσῃ" "gach"]
+   ["τῇ" "na"]
+   ["κτίσει." "cruinne-cè"]],
+  16
+  [["ὁ" "an"]
+   ["πιστεύσας" "a' creidsinn"]
+   ["καὶ" "agus"]
+   ["βαπτισθεὶς" "batestidh"]
+   ["σωθήσεται," "teid a shàbhaladh"]
+   ["ὁ" "an"]
+   ["δὲ" "ach"]
+   ["ἀπιστήσας" "a' diùltadh creidsinn"]
+   ["κατακριθήσεται." "teid a chondamhachadh"]],
+  17
+  [["σημεῖα" "comharraidhean"]
+   ["δὲ" "ach"]
+   ["τοῖς" "dha na"]
+   ["πιστεύσασιν" "a chreid"]
+   ["ταῦτα" "seo"]
+   ["παρακολουθήσει·" "leanaidh"]
+   ["ἐν" "ann an"]
+   ["τῷ" "an"]
+   ["ὀνόματί" "ainm"]
+   ["μου" "mhòr"]
+   ["δαιμόνια" "deamhain"]
+   ["ἐκβαλοῦσιν," "tilgidh iad a-mach"]
+   ["γλώσσαις" "cànain"]
+   ["λαλήσουσιν" "labhraidh iad"]
+   ["καιναῖς," "ùra"]],
+  18
+  [["ὄφεις" "nathraichean"]
+   ["ἀροῦσιν," "togaidh iad"]
+   ["κἂν" "agus ge b' e"]
+   ["θανάσιμόν" "marbhail"]
+   ["τι" "rud"]
+   ["πίωσιν" "òlaidh iad"]
+   ["οὐ" "cha"]
+   ["μὴ" "do"]
+   ["αὐτοὺς" "iad"]
+   ["βλάψῃ," "gin mhathaidh"]
+   ["ἐπὶ" "air"]
+   ["ἀρρώστους" "fhulanach"]
+   ["χεῖρας" "lamhan"]
+   ["ἐπιθήσουσιν" "cuiridh iad"]
+   ["καὶ" "agus"]
+   ["καλῶς" "math"]
+   ["ἕξουσιν." "bidh aca"]],
+  19
+  [["ὁ" "An"]
+   ["μὲν" "gidheadh"]
+   ["οὖν" "uime sin"]
+   ["κύριος" "Tighearna"]
+   ["μετὰ" "le"]
+   ["τὸ" "an"]
+   ["λαλῆσαι" "bruidhinn"]
+   ["αὐτοῖς" "riutha"]
+   ["ἀνελήμφθη" "chaidh a thoirt suas"]
+   ["εἰς" "gu"]
+   ["τὸν" "an"]
+   ["οὐρανὸν" "nèamh"]
+   ["καὶ" "agus"]
+   ["ἐκάθισεν" "shuidh e"]
+   ["ἐκ" "deas"]
+   ["δεξιῶν" "deas"]
+   ["τοῦ" "an"]
+   ["θεοῦ." "Dhè"]],
+  20
+  [["ἐκεῖνοι" "Iadsan"]
+   ["δὲ" "ach"]
+   ["ἐξελθόντες" "a' dol a-mach"]
+   ["ἐκήρυξαν" "shearmonaich iad"]
+   ["πανταχοῦ," "an uile àit"]
+   ["τοῦ" "an"]
+   ["κυρίου" "Tighearna"]
+   ["συνεργοῦντος" "ag obair còmhla"]
+   ["καὶ" "agus"]
+   ["τὸν" "an"]
+   ["λόγον" "facal"]
+   ["βεβαιοῦντος" "a' daingneachadh"]
+   ["διὰ" "le"]
+   ["τῶν" "na"]
+   ["ἐπακολουθούντων" "a' leantainn"]
+   ["σημείων." "comharraidhean"]]}}
